@@ -1,0 +1,133 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.box1{
+    width: 48vw;
+    height: 100vh;
+    border:1px solid rgb(193, 204, 204);
+    float:left;
+    background-color: #14161b;
+}
+.box2{
+    width: 50vw;
+    height: 100vh;
+    border:1px solid rgb(193, 204, 204);
+    justify-content: center;
+    background-color: #1d2128;
+    float:left;
+}
+.p1{
+    font-family:Arial, Helvetica, sans-serif;
+    color:aliceblue;
+    margin-top: 16vh;
+    margin-left: 11vw;
+    margin-bottom: 4vh;
+
+}
+.box2 input[type='text'],input[type='password']{
+    border-radius: 10px;
+    margin-left: 11vw;
+    background-color: #1d2128;
+    margin-bottom: 4vh;
+    border: 1px solid beige;
+    height:8vh;
+    width: 28vw;
+}
+.login{
+    border-radius: 18px;
+    margin-left: 11vw;
+    margin-bottom: 4vh;
+    border:none;
+    background-color: blue;
+    color: white;
+    height:8vh;
+    width: 28vw;
+}
+.forgot{
+    border-radius: 15px;
+    margin-left: 11vw;
+    margin-bottom: 4vh;
+    border: none;
+    background-color:#1d2128;
+    height:8vh;
+    color: white;
+    width: 28vw;
+
+}
+.box2 .forgot:hover{
+  border:none;
+  background-color: #2b3037;
+}
+.facebook{
+    border-radius: 18px;
+    margin-left: 11vw;
+    margin-bottom: 4vh;
+    border:none;
+    background-color: blue;
+    color: white;
+    height:6vh;
+    width: 28vw;
+}
+.newacc{
+    border-radius: 18px;
+    margin-left: 11vw;
+    margin-bottom: 4vh;
+    border:none;
+    background-color:#1d2128;
+    color:skyblue;
+    height:6vh;
+    width: 28vw;
+}
+.box2 .newacc:hover{
+  border:none;
+  background-color: #2b3037;}
+.box2 .facebook:hover{
+  border:none;
+  background-color: #2b3037;
+}
+.pic1{
+    margin-top:180px;
+    height: 35vh;
+    width: 10vw; 
+    transform: rotate(-15deg);
+    position: absolute;
+    top: 5vh;
+    left: 15vw;
+    border-radius:10%;
+    z-index: 1;
+}
+.pic2{
+    margin-top:180px;
+    height: 35vh;
+    width: 10vw; 
+    border-radius:10%;
+    z-index: 3;
+    position: absolute;
+    top: 5vh;
+    left: 20vw;
+}
+.pic3{
+    margin-top:180px;
+    height: 35vh;
+    border-radius:10%;
+    width: 10vw;
+    transform: rotate(15deg);
+    z-index:2;
+    position: absolute;
+    top: 5vh;
+    left: 25vw;
+}
+
+.insta img{
+    margin-top: 50px;
+    margin-left:50px;
+    height: 11vh;
+    width: 7vw;
+    display: inline;
+}
+.p2{
+    margin-left:160px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aliceblue;
+    font-size: x-large;}
